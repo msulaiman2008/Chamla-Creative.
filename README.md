@@ -1,2 +1,19 @@
-# Chamla-Creative.
-Chamla Creative is a modern YouTube channel website dedicated to mobile video editing tutorials, creative tips, XML files, CapCut, Alight Motion, InShot, Nova Editor and more. Explore step-by-step guides, watch the latest tutorials, improve your editing skills and discover new creative ideas. Join our community and stay connected with Chamla Cr
+# To-do list
+
+A small Flask web app: add, edit, check off, filter and delete tasks, with optional due dates.
+
+## Run
+
+    pip install -r requirements.txt
+    python app.py
+
+Open http://127.0.0.1:5000
+
+## Test
+
+    python -m unittest -v
+
+## Notes
+
+- Keep all files in one folder. Tasks are saved in `tasks.db`.
+- There is no login. Before putting it online, add one, set `SECRET_KEY` and use a production server.
