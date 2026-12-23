@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chamla Creative — mobile video editing tutorials, creative tips and XML editing resources.">
+  <title>Chamla Creative | YouTube Tutorials</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home">Chamla <span>Creative</span></a>
+    <p class="tagline">Learn Editing · Create Something Amazing</p>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO OUR CREATIVE WORLD</p>
+        <h1>Make Every Edit<br><span>Extraordinary.</span></h1>
+        <p class="hero-copy">Learn mobile video editing, discover creative techniques and improve your skills with easy tutorials.</p>
+        <a class="button" href="https://youtube.com/@chamlacreative" target="_blank" rel="noopener">Visit YouTube Channel</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle">CC</div>
+        <div class="art-label">CREATE · EDIT · SHARE</div>
+      </div>
+    </section>
+
+    <section class="section" id="videos">
+      <div class="section-heading">
+        <p class="eyebrow">WATCH & LEARN</p>
+        <h2>Latest Tutorials</h2>
+        <p>Explore video editing tutorials from Chamla Creative.</p>
+      </div>
+      <input class="search" type="search" id="search" placeholder="Search tutorials..." aria-label="Search tutorials">
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube.com/embed/sM66yAxfHUs" title="Chamla Creative video tutorial 1" loading="lazy" allowfullscreen></iframe></div>
+          <div class="video-info"><span class="category">VIDEO TUTORIAL</span><h3>Mobile Editing Tutorial</h3><p>Learn creative editing techniques step by step.</p><a href="https://youtu.be/sM66yAxfHUs" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+        </article>
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube.com/embed/NLq7rCto-DE" title="Chamla Creative video tutorial 2" loading="lazy" allowfullscreen></iframe></div>
+          <div class="video-info"><span class="category">VIDEO TUTORIAL</span><h3>Creative Editing Tips</h3><p>Discover useful tips for your editing projects.</p><a href="https://youtu.be/NLq7rCto-DE" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No tutorials found. Try another search.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>About Chamla Creative</h2>
+        <p>Chamla Creative shares mobile video editing tutorials, editing tips, XML resources and creative ideas to help you make better videos. Subscribe and keep learning with us.</p>
+        <a class="text-link" href="https://youtube.com/@chamlacreative" target="_blank" rel="noopener">Explore our channel ↗</a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Join Our Creative Community</h2>
+      <p>Get connected with the Chamla Creative community.</p>
+      <a class="button" href="https://chat.whatsapp.com/DCzU13Zxvvv2rVMT8EuDRh?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home">Chamla <span>Creative</span></a>
+    <p>© 2026 Chamla Creative. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById("search");
+    const cards = [...document.querySelectorAll(".video-card")];
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", () => {
+      const term = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const match = card.innerText.toLowerCase().includes(term);
+        card.hidden = !match;
+        if (match) visible++;
+      });
+      noResults.hidden = visible !== 0;
+    });
+  </script>
+</body>
+</html>
