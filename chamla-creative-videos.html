@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch the latest video tutorials from Chamla Creative.">
+  <title>Chamla Creative | Video Gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0e1018;
+      color: #f5f6fa;
+    }
+    header {
+      padding: 28px 18px;
+      text-align: center;
+      background: #171b29;
+      border-bottom: 1px solid #30364a;
+    }
+    header h1 { margin: 0 0 8px; font-size: clamp(24px, 5vw, 36px); }
+    header p { margin: 0; color: #b9c0d0; }
+    main { width: min(1100px, 92%); margin: 32px auto; }
+    h2 { margin: 0 0 8px; }
+    .intro { color: #b9c0d0; margin: 0 0 22px; }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      gap: 22px;
+    }
+    .video-card {
+      overflow: hidden;
+      background: #191e2d;
+      border: 1px solid #30364a;
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 9px;
+      background: #000;
+    }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-card h3 { margin: 13px 2px 3px; font-size: 17px; }
+    footer {
+      padding: 22px 12px;
+      text-align: center;
+      color: #aeb5c5;
+      border-top: 1px solid #30364a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CHAMLA CREATIVE</h1>
+    <p>Learn • Create • Inspire</p>
+  </header>
+
+  <main>
+    <h2>Our Latest Videos</h2>
+    <p class="intro">Watch tutorials and creative videos from Chamla Creative.</p>
+
+    <section class="video-grid" aria-label="YouTube video gallery">
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/sM66yAxfHUs"
+            title="Chamla Creative video 1"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Video 1</h3>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/NLq7rCto-DE"
+            title="Chamla Creative video 2"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Video 2</h3>
+      </article>
+    </section>
+  </main>
+
+  <footer>© 2026 Chamla Creative. All rights reserved.</footer>
+</body>
+</html>
